@@ -15,6 +15,10 @@
       "destination": "/notes.html"
     },
     {
+      "source": "/world",
+      "destination": "/world.html"
+    },
+    {
       "source": "/about",
       "destination": "/about.html"
     },
@@ -69,13 +73,34 @@
     {
       "source": "/chapter-11",
       "destination": "/chapter-11.html"
-    },
-    {
-      "source": "/chapter-12",
-      "destination": "/chapter-12.html"
     }
   ],
   "redirects": [
+    {
+      "source": "/wiki/world",
+      "destination": "/world",
+      "permanent": true
+    },
+    {
+      "source": "/wiki/world/",
+      "destination": "/world",
+      "permanent": true
+    },
+    {
+      "source": "/Wiki",
+      "destination": "/world",
+      "permanent": true
+    },
+    {
+      "source": "/wiki",
+      "destination": "/world",
+      "permanent": true
+    },
+    {
+      "source": "/World",
+      "destination": "/world",
+      "permanent": true
+    },
     {
       "source": "/Notes",
       "destination": "/notes",

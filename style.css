@@ -4069,3 +4069,268 @@ p.tn-blurred {
 }[data-theme="obsidian"] .support-main .patron-featured,
 [data-theme="obsidian"] .support-main .tier-featured { border-color: var(--red); }[data-theme="obsidian"] .support-main .wallet-box,
 [data-theme="obsidian"] .support-main .shrine-monument { border-color: #2b2721; }
+/* ============================================================
+   AUTHOR'S ORIGINAL POSTSCRIPT (2012 SERIALIZATION ARCHIVE)
+   & ENCYCLOPEDIA LINKING CARDS (reverendinsanity.com.ng)
+   ============================================================ */
+.author-ps-box {
+  max-width: 1000px;
+  margin: 44px auto 0;
+  background: linear-gradient(135deg, #fffdf7 0%, #f9f3e3 100%);
+  border: 1px solid rgba(168, 121, 26, 0.34);
+  border-left: 4px solid var(--gold);
+  border-radius: 14px;
+  padding: 20px 24px 18px;
+  box-shadow: 0 10px 28px rgba(23, 23, 26, 0.06);
+  position: relative;
+}
+.author-ps-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px dashed rgba(168, 121, 26, 0.28);
+}
+.author-ps-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+.author-ps-kicker .ps-seal {
+  background: var(--red);
+  color: #fff;
+  font-family: var(--cjk);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  padding: 2px 7px;
+  border-radius: 5px;
+}
+.author-ps-date {
+  font-family: var(--sans);
+  font-size: 11.5px;
+  color: var(--muted);
+  background: rgba(168, 121, 26, 0.10);
+  border: 1px solid rgba(168, 121, 26, 0.22);
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+.author-ps-body {
+  font-family: var(--serif);
+  font-size: 15.5px;
+  line-height: 1.75;
+  color: var(--body);
+}
+.author-ps-body p {
+  margin: 0 0 10px;
+  text-indent: 0 !important;
+}
+.author-ps-body p:last-child {
+  margin-bottom: 0;
+}
+.author-ps-zh {
+  margin-top: 12px;
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px solid rgba(168, 121, 26, 0.22);
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-family: var(--sans);
+  font-size: 12.5px;
+}
+.author-ps-zh summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--gold);
+  user-select: none;
+}
+.author-ps-zh p {
+  margin: 8px 0 2px;
+  font-family: var(--cjk);
+  font-size: 13.5px;
+  line-height: 1.75;
+  color: var(--muted);
+  text-indent: 0 !important;
+}
+.author-ps-foot {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed rgba(168, 121, 26, 0.24);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-family: var(--sans);
+  font-size: 12px;
+  color: var(--muted);
+}
+.author-ps-foot a {
+  color: var(--red);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(143, 29, 29, 0.25);
+}
+.author-ps-foot a:hover {
+  border-bottom-color: var(--red);
+}
+
+[data-theme="obsidian"] .author-ps-box {
+  background: linear-gradient(135deg, #13110e 0%, #1a1610 100%);
+  border-color: rgba(212, 168, 75, 0.28);
+  border-left-color: var(--gold);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+[data-theme="obsidian"] .author-ps-head,
+[data-theme="obsidian"] .author-ps-foot {
+  border-color: rgba(212, 168, 75, 0.18);
+}
+[data-theme="obsidian"] .author-ps-kicker {
+  color: var(--gold-bright, #ecc768);
+}
+[data-theme="obsidian"] .author-ps-body {
+  color: #ddd6c7;
+}
+[data-theme="obsidian"] .author-ps-zh {
+  background: rgba(0, 0, 0, 0.32);
+  border-color: rgba(212, 168, 75, 0.18);
+}
+[data-theme="obsidian"] .author-ps-zh p {
+  color: #a69f91;
+}
+[data-theme="obsidian"] .author-ps-foot a {
+  color: var(--gold-bright, #ecc768);
+  border-bottom-color: rgba(236, 199, 104, 0.3);
+}
+
+/* Encyclopedia Linking Cards Grid */
+.encyclopedia-hub-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 16px;
+}
+.enc-hub-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 16px 18px;
+  background: linear-gradient(135deg, #fffdf7 0%, #f8f2e2 100%);
+  border: 1px solid rgba(168, 121, 26, 0.28);
+  border-radius: 12px;
+  text-decoration: none;
+  color: var(--ink);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.enc-hub-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--gold);
+  box-shadow: 0 8px 22px rgba(168, 121, 26, 0.14);
+}
+.enc-hub-kicker {
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 6px;
+}
+.enc-hub-title {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 6px;
+}
+.enc-hub-desc {
+  font-family: var(--sans);
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--muted);
+  margin: 0 0 12px;
+}
+.enc-hub-cta {
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--red);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+[data-theme="obsidian"] .enc-hub-card {
+  background: linear-gradient(135deg, #12100d 0%, #191510 100%);
+  border-color: rgba(212, 168, 75, 0.22);
+}
+[data-theme="obsidian"] .enc-hub-card:hover {
+  border-color: rgba(236, 199, 104, 0.5);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+[data-theme="obsidian"] .enc-hub-title {
+  color: #f3eee4;
+}
+[data-theme="obsidian"] .enc-hub-desc {
+  color: #9e9789;
+}
+[data-theme="obsidian"] .enc-hub-cta {
+  color: var(--gold-bright, #ecc768);
+}
+
+.notes-enc-strip {
+  padding: 14px 24px;
+  background: linear-gradient(90deg, #faf5e6 0%, #f4ebd2 100%);
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-family: var(--sans);
+  font-size: 12.5px;
+  color: var(--body);
+}
+.notes-enc-strip strong {
+  color: var(--ink);
+}
+.notes-enc-links {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.notes-enc-links a {
+  color: var(--red);
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(143, 29, 29, 0.25);
+}
+.notes-enc-links a:hover {
+  border-bottom-color: var(--red);
+}
+[data-theme="obsidian"] .notes-enc-strip {
+  background: linear-gradient(90deg, #12100d 0%, #18140f 100%);
+  border-top-color: #1f1c17;
+  color: #c9c4b7;
+}
+[data-theme="obsidian"] .notes-enc-strip strong {
+  color: #ffffff;
+}
+[data-theme="obsidian"] .notes-enc-links a {
+  color: var(--gold-bright, #ecc768);
+  border-bottom-color: rgba(236, 199, 104, 0.3);
+}
+
+@media (max-width: 820px) {
+  .encyclopedia-hub-grid {
+    grid-template-columns: 1fr;
+  }
+}

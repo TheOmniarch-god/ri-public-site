@@ -4564,3 +4564,76 @@ p.tn-blurred {
   .note-meta .meta-dot { display: none; }
   .notes-enc-strip { padding: 10px 13px; }
 }
+
+/* Compact links to each chapter’s centralized notes and original postscript */
+.chapter-reference-panel {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 14px;
+  max-width: 780px;
+  margin: 18px auto 0;
+  padding: 10px 13px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--gold);
+  border-radius: 10px;
+  background: var(--gray-bg);
+  color: var(--body);
+  font: 500 12px/1.4 var(--sans);
+}
+.chapter-reference-label {
+  color: var(--muted);
+  font: 700 9.5px/1.35 var(--sans);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.chapter-reference-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.chapter-reference-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 9px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--red);
+  font: 650 11px/1.35 var(--sans);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.chapter-reference-link:hover {
+  border-color: var(--gold);
+  transform: translateY(-1px);
+}
+.chapter-reference-link:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+[data-theme="obsidian"] .chapter-reference-panel {
+  border-color: var(--line);
+  border-left-color: var(--gold);
+  background: var(--gray-bg);
+}
+[data-theme="obsidian"] .chapter-reference-label { color: var(--muted); }
+[data-theme="obsidian"] .chapter-reference-link {
+  border-color: var(--line);
+  background: var(--card);
+  color: var(--gold-bright, #ecc768);
+}
+@media (max-width: 640px) {
+  .chapter-reference-panel {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .chapter-reference-links { width: 100%; }
+  .chapter-reference-link { flex: 1 1 auto; justify-content: center; }
+}

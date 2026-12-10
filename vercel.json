@@ -73,6 +73,14 @@
     {
       "source": "/chapter-11",
       "destination": "/chapter-11.html"
+    },
+    {
+      "source": "/chapter-12",
+      "destination": "/chapter-12.html"
+    },
+    {
+      "source": "/chapter-13",
+      "destination": "/chapter-13.html"
     }
   ],
   "redirects": [

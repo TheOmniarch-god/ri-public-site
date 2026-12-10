@@ -753,7 +753,8 @@ document.addEventListener("DOMContentLoaded", function () {
       "Drifting Further Apart",
       "Heaven is Unpredictable, Refining Gu Comes with Its Own Hardships",
       "Nothing but a Honey Trap",
-      "The Fragrance of Green Bamboo Wine, a Gu Master Flaunts His Power"
+      "The Fragrance of Green Bamboo Wine, a Gu Master Flaunts His Power",
+      "Bamboo Grove Beneath the Moon, a Pearl of Snow"
     ];
     chapterTitles.forEach(function (title, i) {
       var n = i + 1;

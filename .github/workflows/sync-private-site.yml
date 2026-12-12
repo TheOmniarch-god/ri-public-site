@@ -1,0 +1,85 @@
+name: Sync private site and deploy
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  sync-and-deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Check out public site
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: public-site
+
+      - name: Check out private source
+        uses: actions/checkout@v4
+        with:
+          repository: TheOmniarch-god/Reverend-Insanity-Translation-by-The-Omniarch
+          ref: main
+          token: ${{ secrets.PRIVATE_SOURCE_READ_TOKEN }}
+          persist-credentials: false
+          path: private-source
+
+      - name: Sync docs and prepare Pages site
+        run: |
+          set -euo pipefail
+          source_sha="$(git -C private-source rev-parse --short HEAD)"
+
+          rsync -av --delete \
+            --exclude='.git' \
+            --exclude='.github' \
+            --exclude='CNAME' \
+            private-source/docs/ public-site/
+
+          if [ -f public-site/.github/workflows/deploy.yml ]; then
+            rm -- public-site/.github/workflows/deploy.yml
+          fi
+          touch public-site/.nojekyll
+
+          git -C public-site config user.name "github-actions[bot]"
+          git -C public-site config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C public-site add -A
+          git -C public-site diff --cached --check
+
+          if ! git -C public-site diff --cached --quiet; then
+            git -C public-site commit -m "Sync from private repo ${source_sha}"
+            git -C public-site push origin HEAD:main
+          else
+            echo "No public-file changes; deploying current main."
+          fi
+
+          mkdir -p site-output
+          rsync -av --delete \
+            --exclude='.git' \
+            --exclude='.github' \
+            public-site/ site-output/
+          touch site-output/.nojekyll
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site-output
+
+      - name: Deploy Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

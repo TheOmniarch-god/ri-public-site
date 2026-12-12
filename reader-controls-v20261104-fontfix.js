@@ -748,7 +748,7 @@ document.addEventListener("DOMContentLoaded", function () {
       "Gu Yue Fang Yuan!",
       "Ren Zu’s Three Gu, Hope Opens the Aperture",
       "The Road to the Future Will Be Interesting",
-      "Gu Masters Have Nine Revolutions; Flower-Wine Monk Leaves His Hidden Treasure",
+      "Gu Masters Have Nine Revolutions; Flower-Wine Monk Leaves His Relics Behind",
       "Things Remain, People Have Changed",
       "Drifting Further Apart",
       "Heaven is Unpredictable, Refining Gu Comes with Its Own Hardships",

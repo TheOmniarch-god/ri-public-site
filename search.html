@@ -3,16 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Search — Gu Zhen Ren 蛊真人 | Reverend Insanity | The Omniarch Translation</title>
+<title>Search — Gu Zhen Ren | Reverend Insanity | The Omniarch Translation</title>
 <meta name="description" content="Full-text search across every published chapter of The Omniarch's Reverend Insanity re-translation.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Noto+Sans+SC:wght@400&family=Noto+Serif+SC:wght@500;600&family=Playfair+Display:ital,wght@0,700;0,800;1,400&family=Lora:ital,wght@1,600;1,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261105-notes-enc-v1">
-<link rel="icon" href="favicon.ico" sizes="32x32">
-<link rel="icon" href="icon-48.png" type="image/png" sizes="48x48">
-<link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
+<link rel="stylesheet" href="style.css?v=20261115-omniarch-logo-v1">
+<link rel="icon" href="favicon.ico" sizes="32x32" data-theme-icon-light="favicon.ico" data-theme-icon-dark="favicon-dark.ico">
+<link rel="icon" href="icon-48.png" type="image/png" sizes="48x48" data-theme-icon-light="icon-48.png" data-theme-icon-dark="icon-48-dark.png">
+<link rel="icon" href="icon-192.png" type="image/png" sizes="192x192" data-theme-icon-light="icon-192.png" data-theme-icon-dark="icon-192-dark.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180" data-theme-icon-light="apple-touch-icon.png" data-theme-icon-dark="apple-touch-icon-dark.png">
 <link rel="manifest" href="site.webmanifest">
 <script>
   (function() {
@@ -27,14 +27,23 @@
     }
   })();
 </script>
+<script>
+(function () {
+  var dark = document.documentElement.getAttribute("data-theme") === "obsidian";
+  var icons = document.querySelectorAll("link[data-theme-icon-light][data-theme-icon-dark]");
+  for (var i = 0; i < icons.length; i++) {
+    icons[i].setAttribute("href", icons[i].getAttribute(dark ? "data-theme-icon-dark" : "data-theme-icon-light"));
+  }
+})();
+</script>
 </head>
 <body>
 
 <nav class="nav">
   <div class="nav-inner">
     <a class="nav-logo" href="./">
-      <img class="nav-logo-img" src="logo-circle.png" width="32" height="32" alt="The Omniarch Translation logo">
-      <span class="wordmark"><span class="brand-name">Gu Zhen Ren <span class="hanzi">蛊真人</span></span><span class="brand-sub">Reverend Insanity</span></span>
+      <span class="nav-logo-img brand-mark" role="img" aria-label="The Omniarch Translation logo"></span>
+      <span class="wordmark"><span class="brand-name">Gu Zhen Ren</span><span class="brand-sub">Reverend Insanity</span></span>
     </a>
     <div class="nav-actions">
       <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">
@@ -81,12 +90,12 @@
 
 <footer>
   <div class="footer-inner">
-    <span><img class="f-logo" src="logo-circle.png" width="18" height="18" alt="">The Omniarch Translation</span>
+    <span><span class="f-logo brand-mark" aria-hidden="true"></span>The Omniarch Translation</span>
     <span>Fan translation · For educational purposes</span>
   </div>
 </footer>
 
-<script src="app.js?v=20261115-ch13-v1"></script>
+<script src="app.js?v=20261115-omniarch-logo-v1"></script>
 <script>
   (function () {
     var input = document.getElementById("q");

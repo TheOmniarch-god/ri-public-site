@@ -135,7 +135,16 @@ document.addEventListener("DOMContentLoaded", function () {
   var themeToggle = document.getElementById("themeToggle");
   var themeToggleText = document.getElementById("themeToggleText");
 
+  function syncThemeIcons(theme) {
+    var iconLinks = document.querySelectorAll("link[data-theme-icon-light][data-theme-icon-dark]");
+    var dark = theme === "obsidian";
+    for (var i = 0; i < iconLinks.length; i++) {
+      iconLinks[i].setAttribute("href", iconLinks[i].getAttribute(dark ? "data-theme-icon-dark" : "data-theme-icon-light"));
+    }
+  }
+
   function updateThemeUI(theme) {
+    syncThemeIcons(theme);
     if (themeToggleText) {
       themeToggleText.textContent = theme === "obsidian" ? "Light theme" : "Dark theme";
     }

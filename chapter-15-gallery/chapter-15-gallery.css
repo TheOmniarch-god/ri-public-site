@@ -1,0 +1,25 @@
+/* Chapter 15 Kodoku visual companion; header uses the shared with-header-art component. */
+.omniarch-art{--art-red:var(--red,#8f1d1d);--art-card:var(--card,#fff);--art-ink:var(--ink,#17171a);--art-body:var(--body,#403f3b);--art-muted:var(--muted,#6f6e69);--art-line:var(--line,#e7e5de);width:calc(100% - 48px);max-width:952px;margin:18px auto 24px;padding:22px 22px 20px;background:var(--art-card);border:1px solid var(--art-line);border-radius:12px;box-shadow:0 2px 16px rgba(23,23,26,.04)}
+.omniarch-art__head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:17px}
+.omniarch-art__eyebrow{margin:0 0 4px;color:var(--art-red);font:700 10px/1.4 var(--sans,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif);letter-spacing:.15em;text-transform:uppercase}
+.omniarch-art__head h2{margin:0;color:var(--art-ink);font:700 clamp(20px,2.5vw,26px)/1.2 "Playfair Display",Georgia,serif;letter-spacing:-.015em}
+.omniarch-art__intro{margin:5px 0 0;color:var(--art-muted);font:13px/1.5 var(--sans,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif)}
+.omniarch-art__source{flex:none;color:var(--art-red);font:600 11px/1.4 var(--sans,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--art-red) 35%,transparent);padding-bottom:3px}
+.omniarch-art__source:hover,.omniarch-art__source:focus-visible{color:var(--art-ink);border-color:currentColor}
+.omniarch-art__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.omniarch-art__card{margin:0;min-width:0;overflow:hidden;background:var(--art-card);border:1px solid var(--art-line);border-radius:9px}
+.omniarch-art__open{height:206px;display:grid;place-items:center;position:relative;overflow:hidden;background:#f1efe9;text-decoration:none}
+.omniarch-art__open img{display:block;width:100%;height:100%;max-height:206px;object-fit:contain;transition:transform .22s ease}
+.omniarch-art__zoom{position:absolute;right:8px;bottom:8px;padding:5px 8px;border-radius:5px;background:rgba(16,16,16,.76);color:#fff;font:600 10px/1.2 var(--sans,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif);opacity:0;transform:translateY(3px);transition:opacity .18s,transform .18s}
+.omniarch-art__open:hover img,.omniarch-art__open:focus-visible img{transform:scale(1.025)}
+.omniarch-art__open:hover .omniarch-art__zoom,.omniarch-art__open:focus-visible .omniarch-art__zoom{opacity:1;transform:translateY(0)}
+.omniarch-art__card figcaption{padding:8px 10px 9px;color:var(--art-body);font:600 12px/1.35 var(--sans,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif)}
+.omniarch-art__dialog{width:min(94vw,1100px);max-width:none;max-height:94vh;margin:auto;padding:0;border:1px solid var(--art-line);background:#090909;color:#fff}
+.omniarch-art__dialog::backdrop{background:rgba(0,0,0,.86)}
+.omniarch-art__dialogbar{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;padding:9px 13px;background:#111;border-bottom:1px solid #333;font:600 11px/1.3 var(--sans,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif);letter-spacing:.06em}
+.omniarch-art__close{border:1px solid #555;border-radius:6px;background:transparent;color:#fff;padding:6px 9px;font:inherit;cursor:pointer}
+.omniarch-art__large{display:block;width:auto;height:auto;max-width:100%;max-height:calc(94vh - 48px);margin:0 auto}
+[data-theme="obsidian"] .omniarch-art__open{background:#11100e}
+@media(max-width:680px){.omniarch-art{width:calc(100% - 32px);padding:17px 14px}.omniarch-art__grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.omniarch-art__open{height:190px}.omniarch-art__open img{max-height:190px}.omniarch-art__head{align-items:start;flex-direction:column;gap:9px}}
+@media(max-width:390px){.omniarch-art__grid{gap:7px}.omniarch-art__open{height:155px}.omniarch-art__open img{max-height:155px}.omniarch-art__card figcaption{font-size:11px;padding:7px 8px}}
+@media(prefers-reduced-motion:reduce){.omniarch-art__open img,.omniarch-art__zoom{transition:none}}

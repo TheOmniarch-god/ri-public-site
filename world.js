@@ -1,7 +1,7 @@
 /* ============================================================
    The Gu World — High-Performance 3D WebGL Landscape Engine
    
-   Instant GPU vertex-colored terrain for Qing Mao Mountain,
+   Instant GPU vertex-colored terrain for Green Thatch Mountain,
    Gu Yue Village, Bai Peak, Xiong Peak, and Southern Border.
    Runs at a rock-solid 60 FPS with zero main-thread freezing.
    ============================================================ */
@@ -32,7 +32,7 @@
   function heightAt(x, z) {
     var dCenter = Math.hypot(x, z);
 
-    // Qing Mao Mountain: Primary majestic summit at (5.5, -2.8)
+    // Green Thatch Mountain: Primary majestic summit at (5.5, -2.8)
     var dQingMao = Math.hypot(x - 5.5, z + 2.8);
     var qCone = Math.max(0, 1 - dQingMao / 15.5);
     var qPeak = Math.pow(qCone, 1.8) * 8.6 + (1 - Math.abs(noise(x * 0.38 + 2.1, z * 0.38 + 5.7) * 2 - 1)) * 3.6 * qCone;
@@ -182,7 +182,7 @@
           if (darkTheme) { r = 0.25; g = 0.18; b = 0.12; }
           else { r = 0.48; g = 0.36; b = 0.24; }
         } else if (y > 1.2 && y < 6.8 && slope < 0.45) {
-          // Verdant Qing Mao bamboo green
+          // Green-thatch-inspired bamboo green
           if (darkTheme) { r = 0.14; g = 0.27; b = 0.13; }
           else { r = 0.28; g = 0.50; b = 0.24; }
         } else {

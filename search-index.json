@@ -32,7 +32,7 @@
     },
     {
       "num": 7,
-      "title": "Gu Masters Have Nine Revolutions; Flower-Wine Monk Leaves His Relics Behind",
+      "title": "Gu Masters Have Nine Revolutions; Flower-Wine Monk Leaves His Trove Behind",
       "words": 1949
     },
     {
@@ -74,6 +74,11 @@
       "num": 15,
       "title": "History Is Written by the Victors",
       "words": 1401
+    },
+    {
+      "num": 16,
+      "title": "Pocketing It All",
+      "words": 1558
     }
   ],
   "paras": [
@@ -1380,7 +1385,7 @@
     {
       "c": 7,
       "p": 39,
-      "t": "He gave a long, lazy stretch, and in his heart he could not help but feel resentful. “Where on earth did this Flower-Wine Monk die? Why have I searched all around the village and still haven’t found his relics?”"
+      "t": "He gave a long, lazy stretch, and in his heart he could not help but feel resentful. “Where on earth did this Flower-Wine Monk die? Why have I searched all around the village and still haven’t found his inheritance?”"
     },
     {
       "c": 7,
@@ -1395,7 +1400,7 @@
     {
       "c": 7,
       "p": 42,
-      "t": "A Liquor Worm is a very precious kind of Gu. Still flushed with wine, that Gu Master risked entering the cave and reached a hidden cavern. There, he discovered the skeletal remains of the Flower-Wine Monk, along with his relics."
+      "t": "A Liquor Worm is a very precious kind of Gu. Still flushed with wine, that Gu Master risked entering the cave and reached a hidden cavern. There, he discovered the skeletal remains of the Flower-Wine Monk, along with the inheritance he had left behind."
     },
     {
       "c": 7,
@@ -1975,7 +1980,7 @@
     {
       "c": 9,
       "p": 62,
-      "t": "Still, he had to explore. His parents' inheritance could only be reclaimed when he turned sixteen the following year, while the Flower-Wine Monk's relics might be obtained in the near term."
+      "t": "Still, he had to explore. His parents' inheritance could only be reclaimed when he turned sixteen the following year, while the Flower-Wine Monk's trove might be obtained in the near term."
     },
     {
       "c": 9,
@@ -2370,7 +2375,7 @@
     {
       "c": 11,
       "p": 34,
-      "t": "Fang Yuan glanced at the sky. The rain had already stopped, and dusk was near. He might as well eat in the hall before heading straight out of the village to explore the Flower-Wine Monk’s relics. He told the innkeeper, “I’ll eat in the hall.”"
+      "t": "Fang Yuan glanced at the sky. The rain had already stopped, and dusk was near. He might as well eat in the hall before heading straight out of the village to explore the Flower-Wine Monk’s trove. He told the innkeeper, “I’ll eat in the hall.”"
     },
     {
       "c": 11,
@@ -2405,7 +2410,7 @@
     {
       "c": 11,
       "p": 41,
-      "t": "“In other words, the situation now is this: even if I find the Liquor Worm, I may not have primeval stones to help me refine it. But I still have to keep searching, because the Flower-Wine Monk’s relics are very likely to include a great many primeval stones.”"
+      "t": "“In other words, the situation now is this: even if I find the Liquor Worm, I may not have primeval stones to help me refine it. But I still have to keep searching, because the Flower-Wine Monk’s trove is very likely to include a great many primeval stones.”"
     },
     {
       "c": 11,
@@ -2415,7 +2420,7 @@
     {
       "c": 12,
       "p": 1,
-      "t": "“Now, every problem comes down to the Flower-Wine Monk’s relics. If I can find them, every difficulty will be readily resolved. Should I fail to find them, these difficulties will greatly slow the pace of my cultivation. I would be left far behind my peers at the very outset of my cultivation. How puzzling. I have spent more than a week trying to draw out the Liquor Worm. Why have I still seen no result?”"
+      "t": "“Now, every problem comes down to the Flower-Wine Monk’s trove. If I can find it, every difficulty will be readily resolved. Should I fail to find it, these difficulties will greatly slow the pace of my cultivation. I would be left far behind my peers at the very outset of my cultivation. How puzzling. I have spent more than a week trying to draw out the Liquor Worm. Why have I still seen no result?”"
     },
     {
       "c": 12,
@@ -3110,7 +3115,7 @@
     {
       "c": 13,
       "p": 13,
-      "t": "When a story is passed down from generation to generation, it is only normal for it to become distorted. Yet in Fang Yuan’s memory, although the account of that Gu Master discovering the relics was highly authentic and credible, he still suspected that other truths might lie hidden within it."
+      "t": "When a story is passed down from generation to generation, it is only normal for it to become distorted. Yet in Fang Yuan’s memory, although the account of that Gu Master discovering the trove was highly authentic and credible, he still suspected that other truths might lie hidden within it."
     },
     {
       "c": 13,
@@ -3120,7 +3125,7 @@
     {
       "c": 13,
       "p": 15,
-      "t": "“Putting myself in his place, suppose I were that Gu Master and had discovered the Flower-Wine Monk’s relics: why would I not keep them all to myself, instead of reporting it to the clan? Never mind any sense of clan honour; everyone has greedy desires. What was it that prompted that Gu Master to go against the desires in his heart, willingly giving up all the benefits to report this discovery to the clan’s higher-ups?”"
+      "t": "“Putting myself in his place, suppose I were that Gu Master and had discovered the Flower-Wine Monk’s trove: why would I not keep it all to myself, instead of reporting it to the clan? Never mind any sense of clan honour; everyone has greedy desires. What was it that prompted that Gu Master to go against the desires in his heart, willingly giving up all the benefits to report this discovery to the clan’s higher-ups?”"
     },
     {
       "c": 13,
@@ -3135,7 +3140,7 @@
     {
       "c": 13,
       "p": 18,
-      "t": "Fang Yuan could not help thinking of himself: “In any case, after buying this jar of Green Bamboo Wine, I now have only two primeval stones left on me. If I still cannot find the relics, I will be in real trouble. This move today counts as staking everything on a single throw!”"
+      "t": "Fang Yuan could not help thinking of himself: “In any case, after buying this jar of Green Bamboo Wine, I now have only two primeval stones left on me. If I still cannot find the trove, I will be in real trouble. This move today counts as staking everything on a single throw!”"
     },
     {
       "c": 13,
@@ -4131,6 +4136,316 @@
       "c": 15,
       "p": 51,
       "t": "“I’ll deal with you later!” Flower-Wine Monk shot a fierce glare at the remaining clan elders, then fled into the woods like lightning and vanished without a trace in the blink of an eye."
+    },
+    {
+      "c": 16,
+      "p": 1,
+      "t": "“Move a muscle, and see what happens!”"
+    },
+    {
+      "c": 16,
+      "p": 2,
+      "t": "“You’ve already fallen victim to my signature poison Gu. Without my antidote Gu, you’ll be reduced to pus and blood and die in seven days.”"
+    },
+    {
+      "c": 16,
+      "p": 3,
+      "t": "“Compared with Lord Flower-Wine, this junior isn’t worth shit! I lost my head. I had eyes but failed to see Mount Tai, and offended Lord Flower-Wine. Lord Flower-Wine, please, in consideration of my clan’s wholehearted hospitality earlier, spare my life!”"
+    },
+    {
+      "c": 16,
+      "p": 4,
+      "t": "On the wall, the image began playing back for a second time."
+    },
+    {
+      "c": 16,
+      "p": 5,
+      "t": "Fang Yuan said nothing. Only when the image began replaying for a third time did he let out a quiet sigh. “So that’s how it is.”"
+    },
+    {
+      "c": 16,
+      "p": 6,
+      "t": "Flower-Wine Monk must have used an Audiovisual Recording Gu to leave these images and sounds on the stone wall. This Gu can record images and project them."
+    },
+    {
+      "c": 16,
+      "p": 7,
+      "t": "The Audiovisual Recording Gu sustained itself on light and sound. For some reason, the hidden cavern within the cliff was always suffused with red light. Fissures in the stone linked it to the outside, allowing sounds through; the rumble of a small waterfall filled Fang Yuan’s ears."
+    },
+    {
+      "c": 16,
+      "p": 8,
+      "t": "And so, the Audiovisual Recording Gu survived within the cavern hidden in the cliff."
+    },
+    {
+      "c": 16,
+      "p": 9,
+      "t": "Fang Yuan must have roused the Audiovisual Recording Gu concealed in the stone wall when he brushed aside the withered vines."
+    },
+    {
+      "c": 16,
+      "p": 10,
+      "t": "Anyone with half a brain could piece it together and see that the footage was authentic."
+    },
+    {
+      "c": 16,
+      "p": 11,
+      "t": "At the time, the fourth-generation clan leader failed in his attempt to ambush Flower-Wine Monk. After his defeat, he struck again by surprise and managed to repel Flower-Wine Monk, but died in the process. This was a shameful part of history, so the few clan elders who survived covered it up and distorted the truth."
+    },
+    {
+      "c": 16,
+      "p": 12,
+      "t": "They switched the roles of the fourth-generation clan leader and Flower-Wine Monk."
+    },
+    {
+      "c": 16,
+      "p": 13,
+      "t": "In the altered account, Flower-Wine Monk was branded a demon who, defeated in battle, resorted to a sneak attack and was killed on the spot. The fourth-generation clan leader, by contrast, was hailed as a hero of integrity."
+    },
+    {
+      "c": 16,
+      "p": 14,
+      "t": "But there was a glaring flaw in the story itself."
+    },
+    {
+      "c": 16,
+      "p": 15,
+      "t": "The flaw was this: Flower-Wine Monk had supposedly been killed on the spot, so his remains should have been in the Gu Yue Clan’s possession. But why had another skeleton turned up?"
+    },
+    {
+      "c": 16,
+      "p": 16,
+      "t": "In his previous life, the Gu Master who discovered this cavern must have recognized the danger the footage revealed."
+    },
+    {
+      "c": 16,
+      "p": 17,
+      "t": "The surviving clan elders had long since passed away; still, the clan’s leadership must have quietly preserved the truth, wary that Flower-Wine Monk might return."
+    },
+    {
+      "c": 16,
+      "p": 18,
+      "t": "That Gu Master saw the danger in claiming the trove for himself: should his ties to Flower-Wine Monk ever come to light, the clan’s leaders would surely purge him."
+    },
+    {
+      "c": 16,
+      "p": 19,
+      "t": "Having weighed the risks, he dared not conceal the trove and chose to report it to the clan’s leaders."
+    },
+    {
+      "c": 16,
+      "p": 20,
+      "t": "His actions further attested to his loyalty to the clan; the way things turned out for him confirmed that he had chosen wisely."
+    },
+    {
+      "c": 16,
+      "p": 21,
+      "t": "Yet his choice was no indication that Fang Yuan would follow suit."
+    },
+    {
+      "c": 16,
+      "p": 22,
+      "t": "“A trove one has gone to such trouble to uncover should be kept entirely to oneself. Why share it with anyone else? Even if it’s discovered, so what? No risk, no reward. That Gu Master really was a coward.” Fang Yuan smiled coldly and paid no further heed to the images still replaying on the stone wall. Instead, he turned and reached out, wrenching the withered vines and dead roots apart."
+    },
+    {
+      "c": 16,
+      "p": 23,
+      "t": "The Flower-Wine Monk’s remains had not escaped the damage either. They had been perfectly intact, but now lay broken into several pieces."
+    },
+    {
+      "c": 16,
+      "p": 24,
+      "t": "Fang Yuan thought nothing of it. He kicked the obstructing leg bone aside, crouched down again, and resumed his search for the trove."
+    },
+    {
+      "c": 16,
+      "p": 25,
+      "t": "His first find was a bag of primeval stones. He opened it to find only fifteen."
+    },
+    {
+      "c": 16,
+      "p": 26,
+      "t": "“What a pauper,” Fang Yuan scoffed. The Flower-Wine Monk had seemed so well-off, yet he had so little saved."
+    },
+    {
+      "c": 16,
+      "p": 27,
+      "t": "But Fang Yuan soon saw the reason. After that fierce battle, the Flower-Wine Monk had also been struck by Moon Shadow Gu. He must have used primeval stones to heal his wounds. Fifteen left was not bad at all."
+    },
+    {
+      "c": 16,
+      "p": 28,
+      "t": "Fang Yuan came upon the remains of several more dead Gu. Most were plant-type Gu, all utterly withered."
+    },
+    {
+      "c": 16,
+      "p": 29,
+      "t": "Gu are living things, too. They must be fed, and most are fussy about their diet. Grass Gu and Flower Gu may be undemanding about food, but not a ray of sunlight reaches this hidden cavern."
+    },
+    {
+      "c": 16,
+      "p": 30,
+      "t": "And then…"
+    },
+    {
+      "c": 16,
+      "p": 31,
+      "t": "And then there was nothing more."
+    },
+    {
+      "c": 16,
+      "p": 32,
+      "t": "The Flower-Wine Monk first fought a fierce battle against the fourth-generation clan leader, his equal in rank, before taking on nearly ten clan elders. By the time he reached this place, many of his Gu had already been spent. Hoping to heal his wounds, he stimulated the Wine-sack Flower Gu and Rice-bag Grass Gu to grow. But Moon Shadow Gu ultimately dragged him down and killed him."
+    },
+    {
+      "c": 16,
+      "p": 33,
+      "t": "After three hundred years, all the Gu still on Flower-Wine Monk’s body had died too."
+    },
+    {
+      "c": 16,
+      "p": 34,
+      "t": "Only two Gu had survived: the Audiovisual Recording Gu concealed in the stone wall and the Liquor Worm."
+    },
+    {
+      "c": 16,
+      "p": 35,
+      "t": "The Liquor Worm must have clung to life by relying on the Wine-sack Flower Gu. Yet as the flower’s stalks withered one by one, the worm lost its source of food."
+    },
+    {
+      "c": 16,
+      "p": 36,
+      "t": "With its food source gone, the Liquor Worm had no choice but to venture outside in search of wild Wine-sack Flowers."
+    },
+    {
+      "c": 16,
+      "p": 37,
+      "t": "The rich aroma of Green Bamboo Wine drew the Liquor Worm to Fang Yuan that night."
+    },
+    {
+      "c": 16,
+      "p": 38,
+      "t": "“The Audiovisual Recording Gu could record only once; it was a consumable Gu. The Liquor Worm must have been the greatest gain from this expedition after all. No wonder the Gu Master reported to the clan. The gains were too small to warrant such a risk.” A realisation dawned on Fang Yuan."
+    },
+    {
+      "c": 16,
+      "p": 39,
+      "t": "Fang Yuan remembered that the Gu Master had already reached Third Revolution; the Liquor Worm was merely a First Revolution Gu. It was precious to Fang Yuan, but the Gu Master could easily do without it."
+    },
+    {
+      "c": 16,
+      "p": 40,
+      "t": "But it was obvious that the clan had also given him a substantial reward for his report."
+    },
+    {
+      "c": 16,
+      "p": 41,
+      "t": "“Should I report this to the clan as well?” Fang Yuan considered it briefly and dismissed the idea."
+    },
+    {
+      "c": 16,
+      "p": 42,
+      "t": "At first, the Flower-Wine Monk’s trove appeared to be nothing more than the Liquor Worm and the primeval stones. In truth, there was more to it."
+    },
+    {
+      "c": 16,
+      "p": 43,
+      "t": "The real value lay in this very wall, with the Audiovisual Recording Gu concealed within."
+    },
+    {
+      "c": 16,
+      "p": 44,
+      "t": "More precisely, it was the images continually playing across the stone wall."
+    },
+    {
+      "c": 16,
+      "p": 45,
+      "t": "The footage could readily be sold to the other two villages on Green Thatch Mountain. Their leaders would be keen to see such decisive proof that could undermine the clan’s convictions, and would surely pay more than the clan’s reward."
+    },
+    {
+      "c": 16,
+      "p": 46,
+      "t": "What?"
+    },
+    {
+      "c": 16,
+      "p": 47,
+      "t": "“You mean a sense of honour and belonging to the clan?”"
+    },
+    {
+      "c": 16,
+      "p": 48,
+      "t": "“My apologies, but Fang Yuan has none of that whatsoever.”"
+    },
+    {
+      "c": 16,
+      "p": 49,
+      "t": "Besides, this footage is no force capable of razing a household and wiping out a clan; it cannot cause much real damage."
+    },
+    {
+      "c": 16,
+      "p": 50,
+      "t": "The indifferent clan would not value Fang Yuan either. He had to rely on his own efforts to develop cultivation resources and, especially early on, borrow strength from all sides."
+    },
+    {
+      "c": 16,
+      "p": 51,
+      "t": "“Rely on the clan? Heh.” Fang Yuan sneered inwardly. “How could I be as naïve as I was in my previous life?”"
+    },
+    {
+      "c": 16,
+      "p": 52,
+      "t": "Rely on no one; in this world, everything depends on you alone."
+    },
+    {
+      "c": 16,
+      "p": 53,
+      "t": "After making certain the hidden cavern had been picked clean, Fang Yuan retraced his way out."
+    },
+    {
+      "c": 16,
+      "p": 54,
+      "t": "Bracing against the water pressure, Fang Yuan squeezed past the massive boulder and emerged from the mountain. As he looked back at it, a memory from his previous life resurfaced: the skeleton was said to have been found in an underground cavern. But how could this be underground? It was plainly within the mountain wall."
+    },
+    {
+      "c": 16,
+      "p": 55,
+      "t": "No wonder he had spent seven days searching in vain, despite all the trouble he had gone to."
+    },
+    {
+      "c": 16,
+      "p": 56,
+      "t": "In his previous life, the clan must have destroyed the screen wall as soon as it found this place and spread a mixture of truth and lies to mislead its members."
+    },
+    {
+      "c": 16,
+      "p": 57,
+      "t": "He found this place tonight through a mix of luck and preparation, but the Green Bamboo Wine was probably the biggest factor."
+    },
+    {
+      "c": 16,
+      "p": 58,
+      "t": "The wine’s aroma was truly rich, perhaps the richest on Green Thatch Mountain."
+    },
+    {
+      "c": 16,
+      "p": 59,
+      "t": "Perhaps, after his heartbreak, this was the very wine the Gu Master drank in Fang Yuan’s previous life."
+    },
+    {
+      "c": 16,
+      "p": 60,
+      "t": "But none of that mattered anymore. Fang Yuan had nearly exhausted the Flower-Wine Monk’s trove. The result was somewhat disappointing, but understandable. More importantly, he had obtained the Liquor Worm he originally sought, along with the primeval stones he needed most."
+    },
+    {
+      "c": 16,
+      "p": 61,
+      "t": "“Next, I’ll stay at the inn and give all my attention to refining Gu. Once I have my vital Gu, I can return to the academy, take up residence in the student dormitory, and cultivate with the clan’s resources. A brief stay here is no problem, but lingering too long would be costly.” Fang Yuan mused as he kept walking toward the village."
+    },
+    {
+      "c": 16,
+      "p": 62,
+      "t": "He had two primeval stones left and gained fifteen more, bringing his total to seventeen. Yet what did a mere seventeen primeval stones mean to a Gu Master?"
     }
   ]
 }

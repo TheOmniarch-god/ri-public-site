@@ -93,6 +93,10 @@
     {
       "source": "/chapter-16",
       "destination": "/chapter-16.html"
+    },
+    {
+      "source": "/chapter-17",
+      "destination": "/chapter-17.html"
     }
   ],
   "redirects": [

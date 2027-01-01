@@ -63,8 +63,8 @@
   justify-content: space-between;
   gap: 20px;
 }.nav-logo { display: flex; align-items: center; gap: 11px; }.nav-logo-img {
-  width: 43px;
-  height: 32px;
+  width: 48px;
+  height: 48px;
   border-radius: 0;
   flex: none;
 }.nav-logo .wordmark {
@@ -80,8 +80,9 @@
   gap: 2px;
 }.nav-logo .brand-name {
   font-size: 15.5px;
-  font-weight: 800;
-  letter-spacing: 0.03em;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: none;
   line-height: 1;
   display: inline-flex;
   align-items: baseline;
@@ -141,8 +142,8 @@
     gap: 8px;
     min-width: 0;
   }.nav-logo-img {
-    width: 38px;
-    height: 28px;
+    width: 42px;
+    height: 42px;
   }.nav-logo .wordmark {
   font-size: 12px;
   font-weight: 500;
@@ -156,8 +157,9 @@
   gap: 2px;
 }.nav-logo .brand-name {
   font-size: 15.5px;
-  font-weight: 800;
-  letter-spacing: 0.03em;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: none;
   line-height: 1;
   display: inline-flex;
   align-items: baseline;
@@ -639,11 +641,11 @@
   font-size: 12.5px;
   color: var(--muted);
 }.f-logo {
-  width: 27px;
-  height: 20px;
+  width: 40px;
+  height: 30px;
   border-radius: 0;
   display: inline-block;
-  vertical-align: -5px;
+  vertical-align: -7px;
   margin-right: 8px;
 }.vol-discord-btn {
   display: inline-flex;
@@ -1766,8 +1768,8 @@
   align-items: center;
   justify-content: center;
 }.community-logo {
-  width: 68px;
-  height: 50px;
+  width: 112px;
+  height: 112px;
   border-radius: 0;
   box-shadow: none;
   border: 0;
@@ -4626,11 +4628,11 @@ p.tn-blurred {
   .chapter-reference-link { flex: 1 1 auto; justify-content: center; }
 }
 
-/* Omniarch logo variants — supplied artwork swaps with the active site theme. */
+/* Text-free Omniarch emblem swaps from black to white with the active site theme. */
 .brand-mark {
   display: block;
   flex: none;
-  background-image: url("assets/branding/omniarch-logo-light.png?v=20261115-omniarch-brand-v2");
+  background-image: url("assets/branding/omniarch-logo-light.png?v=20261115-omniarch-logo-v8");
   background-repeat: no-repeat;
   background-position: center;
   background-size: contain;
@@ -4638,17 +4640,31 @@ p.tn-blurred {
   border-radius: 0;
 }
 [data-theme="obsidian"] .brand-mark {
-  background-image: url("assets/branding/omniarch-logo-dark.png?v=20261115-omniarch-brand-v2");
+  background-image: url("assets/branding/omniarch-logo-dark.png?v=20261115-omniarch-logo-v8");
 }
 .f-logo.brand-mark {
   display: inline-block;
 }
+.footer-inner > span:first-child {
+  color: var(--ink);
+  font-weight: 900;
+  letter-spacing: 0.045em;
+}
+.brand-title {
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: none;
+}
+.brand-text .brand-sub {
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
 .brand-logo {
-  width: 43px;
-  height: 32px;
+  width: 52px;
+  height: 40px;
 }
 .error-logo {
-  width: 76px;
-  height: 56px;
+  width: 92px;
+  height: 68px;
   margin: 0 auto 20px;
 }

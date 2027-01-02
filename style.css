@@ -4628,11 +4628,11 @@ p.tn-blurred {
   .chapter-reference-link { flex: 1 1 auto; justify-content: center; }
 }
 
-/* Light theme uses the white inverse; obsidian keeps the historical dark disc. */
+/* Light mode uses the supplied inverse; obsidian uses the white-on-black mark. */
 .brand-mark {
   display: block;
   flex: none;
-  background-image: url("logo-circle-white.png?v=20261115-omniarch-logo-v12");
+  background-image: url("assets/branding/omniarch-inverted.png?v=20261115-omniarch-logo-v13");
   background-repeat: no-repeat;
   background-position: center;
   background-size: contain;
@@ -4640,7 +4640,7 @@ p.tn-blurred {
   border-radius: 0;
 }
 [data-theme="obsidian"] .brand-mark {
-  background-image: url("logo-circle.png?v=20261115-omniarch-logo-v11");
+  background-image: url("assets/branding/omniarch_no_text.png?v=20261115-omniarch-logo-v13");
 }
 .f-logo.brand-mark {
   display: inline-block;

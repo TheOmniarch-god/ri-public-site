@@ -4628,16 +4628,19 @@ p.tn-blurred {
   .chapter-reference-link { flex: 1 1 auto; justify-content: center; }
 }
 
-/* The original circular Omniarch emblem is shared across site themes. */
+/* Light theme uses the white inverse; obsidian keeps the historical dark disc. */
 .brand-mark {
   display: block;
   flex: none;
-  background-image: url("logo-circle.png?v=20261115-omniarch-logo-v11");
+  background-image: url("logo-circle-white.png?v=20261115-omniarch-logo-v12");
   background-repeat: no-repeat;
   background-position: center;
   background-size: contain;
   background-color: transparent;
   border-radius: 0;
+}
+[data-theme="obsidian"] .brand-mark {
+  background-image: url("logo-circle.png?v=20261115-omniarch-logo-v11");
 }
 .f-logo.brand-mark {
   display: inline-block;

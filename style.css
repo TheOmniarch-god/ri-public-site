@@ -4631,7 +4631,7 @@ p.tn-blurred {
 .brand-mark {
   display: block;
   flex: none;
-  background-image: url("assets/branding/omniarch-mark-light.png?v=20261115-omniarch-logo-v20");
+  background-image: url("assets/branding/omniarch-mark-light.png?v=20261115-omniarch-logo-v21");
   background-repeat: no-repeat;
   background-position: center;
   background-size: contain;
@@ -4639,17 +4639,24 @@ p.tn-blurred {
   border-radius: 0;
 }
 [data-theme="obsidian"] .brand-mark {
-  background-image: url("assets/branding/omniarch-mark-dark.png?v=20261115-omniarch-logo-v20");
+  background-image: url("assets/branding/omniarch-mark-dark.png?v=20261115-omniarch-logo-v21");
+}
+/* Community artwork intentionally keeps its supplied light/dark backgrounds. */
+.community-logo.brand-mark {
+  background-image: url("assets/branding/omniarch-inverted.png?v=20261115-omniarch-logo-v21");
+}
+[data-theme="obsidian"] .community-logo.brand-mark {
+  background-image: url("assets/branding/omniarch_no_text.png?v=20261115-omniarch-logo-v21");
 }
 .footer-logo {
-  background-image: url("assets/branding/omniarch-footer-light.png?v=20261115-omniarch-logo-v20");
+  background-image: url("assets/branding/omniarch-footer-light.png?v=20261115-omniarch-logo-v21");
   background-repeat: no-repeat;
   background-position: center;
   background-size: contain;
   background-color: transparent;
 }
 [data-theme="obsidian"] .footer-logo {
-  background-image: url("assets/branding/omniarch-footer-dark.png?v=20261115-omniarch-logo-v20");
+  background-image: url("assets/branding/omniarch-footer-dark.png?v=20261115-omniarch-logo-v21");
 }
 .footer-inner > span:first-child {
   display: flex;
